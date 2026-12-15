@@ -1,0 +1,9 @@
+obj/
+libs/
+build/
+.gradle/
+*.o
+*.so
+*.exe
+*.log
+.DS_Store
